@@ -2,7 +2,9 @@
 *Translated from the Simplified Chinese page.*
 
 **Mod Name**: Minecraft++
+
 **Latest Mod Version**: 1.0.0
+
 **Supported Languages**: 简体中文 (中国大陆) / English (US)
 
 ---
