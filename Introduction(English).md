@@ -286,6 +286,7 @@ Compared to vanilla bow:
 ### Blaze Flower Crop
 - Does not generate naturally.
 - Only grows on top of Soul Soil.
+- Cannot be bonemealed.
 - Requires light level ≤ 8 to advance to the next stage.
 - Has 3 growth stages; when mature, the crop becomes a Blaze Flower.
 - Breaking drops 1 Blaze Flower Seed.
