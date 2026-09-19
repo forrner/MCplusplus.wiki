@@ -128,7 +128,7 @@ A vanilla-style survival expansion mod, with all new content designed to match t
 - **Crafting**: 1 Strawberry + 8 Gold Ingots → 1 Golden Strawberry
 
 ### Suspicious Stew
-- **Crafting**: 1 Red Mushroom + 1 Brown Mushroom + 1 Bowl + 1 Blaze Flower → 1 Suspicious Stew (Fire Resistance 5s)
+- **Crafting**: 2 Red Mushroom/Brown Mushroom/Shelf Mushroom(26.3 and above) + 1 Bowl + 1 Blaze Flower → 1 Suspicious Stew (Fire Resistance 5s)
 
 ### Diamond Nugget
 - **Crafting**: 1 Diamond → 4 Diamond Nuggets
