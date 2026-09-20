@@ -3,7 +3,7 @@
 
 **Mod Name**: Minecraft++
 
-**Latest Mod Version**: 1.0.0
+**Latest Mod Version**: 1.0.1
 
 **Supported Languages**: 简体中文 (中国大陆) / English (US)
 
