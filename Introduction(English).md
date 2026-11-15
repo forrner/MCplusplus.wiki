@@ -3,7 +3,7 @@
 
 **Mod Name**: Minecraft++
 
-**Latest Mod Version**: 1.0.1
+**Latest Mod Version**: 1.1.0
 
 **Supported Languages**: 简体中文 (中国大陆) / English (US)
 
@@ -53,7 +53,7 @@ A vanilla-style survival expansion mod, with all new content designed to match t
 - Tin Block, Tin Stairs, Tin Slab
 
 ### Natural Blocks
-- Tin Ore, Deepslate Tin Ore, Lead Ore, Deepslate Lead Ore, Strawberry Seeds, Hot Obsidian
+- Tin Ore, Deepslate Tin Ore, Lead Ore, Deepslate Lead Ore, Strawberry Seeds, Reed , Hot Obsidian
 - Blaze Flower Seeds, Blaze Flower, Voidium Ore, Depleted Voidium Ore
 
 ### Functional Blocks
@@ -140,6 +140,9 @@ A vanilla-style survival expansion mod, with all new content designed to match t
 
 ### Sugar
 - **Crafting**: 3 Beetroots or 3 Strawberries → 3 Sugar
+
+### Lime Dye
+- **Crafting**: 1 Reed → 1 Lime Dye
 
 ### Coal Tar
 - **Smelting**: Blast Furnace smelting Coal Block, yields 1 experience.
@@ -247,6 +250,7 @@ Compared to vanilla bow:
 - **Obtaining**:
   - Found in village house chests in plains/savanna, in dungeon chests and in mineshaft minecart chests with 60% chance for 1–3 seeds.
   - When a zombie is killed by a player or tamed wolf, drop chance: 0.01 (no Looting), 0.02 (Looting I), 0.03 (II), 0.04 (III) – drops 1 seed.
+- **Composting**:Strawberry Seeds have a 30% chance to add a compost layer.
 
 ### Strawberry Crop
 - Does not generate naturally.
@@ -264,14 +268,23 @@ Compared to vanilla bow:
 - Growth is about 60% as fast as wheat
 
 ### Strawberry
-- Right-click to eat: restores 2 hunger, 1.2 saturation.
+- **Right-click to eat**: restores 2 hunger, 1.2 saturation.
+- **Composting**:Strawberry have a 50% chance to add a compost layer.
 
 ### Golden Strawberry
-- Right-click to eat: restores 2 hunger, 4.8 saturation, and grants Night Vision for 120 seconds.
+- **Obtaining**: Has a 25% chance to be found in Mineshaft and Monster room chests, in stacks of 1~2.
+- **Right-click to eat**: restores 2 hunger, 4.8 saturation, and grants Night Vision for 120 seconds.
+
+### Reed
+- **World Generation**: Reeds generate in clumps on one-block-deep shallow water along the banks of Plains, Sunflower Plains, Swamp, and Mangrove Swamp biomes. Each chunk has a 50% chance to generate one clump, and each clump contains up to 40 reeds.
+- **Obtaining**: Using Bone Meal on a reed drops 1 new reed.
+- **Placement**: Can only be placed in one-block-deep water on top of Clay, Moss Block, Grass Block, Dirt, Rooted Dirt, Coarse Dirt, Mud, Muddy Mangrove Roots, Sand, or Gravel.
+- **Composting**: Reeds have a 50% chance to add a compost layer.
+- **Fuel**: Burns for 15 seconds.
 
 ### Coal Tar
-- **Obtaining**: Only by smelting a Coal Block in a Blast Furnace (20s).
-- **Usage**: Can be used as fuel, burn time 900 seconds.
+- **Obtaining**: Only by smelting a Coal Block in a Blast Furnace (40s).
+- **Fuel**: Burn time 900 seconds.
 
 ### Tin Block / Tin Stairs / Tin Slab
 - Building blocks, require at least a stone pickaxe to mine; otherwise, mining takes longer and drops nothing.
@@ -300,7 +313,7 @@ Compared to vanilla bow:
 
 ### Blaze Shard
 - **Obtaining**:
-  - Nether fortress chests: 50% chance for 1–4 shards.
+  - Nether fortress and Ruined Portal chests: 50% chance for 1–4 shards.
   - When a Blaze is killed by a player or tamed wolf, 50% chance to drop 1–2 shards (not affected by Looting).
 
 ### Blaze Torch
